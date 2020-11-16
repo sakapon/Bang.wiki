@@ -1,20 +1,33 @@
 ## Namespaces and Classes
 
 - Collections
-  - Array
-  - Binary Search
-  - Sorted List
-- Math
-  - Combinatorics
-    - Permutation, Combination, Power
-  - [Primes](Features-(Primes))
-  - Power
-  - Triangular
-- LINQ
-  - Sequential Grouping
+  - Array (Jagged)
+  - Deque
+  - Static RAQ
+  - Bucket Sort
+  - Radix Sort
 - Data Trees
   - Priority Queue (Heap)
   - Union-Find Tree
+  - Segment Tree
+  - Lazy Segment Tree
+- IO
+  - Console Scanner
+- LINQ
+  - Grouping
+    - Sequential
+    - Tally
+- Math
+  - Combinatorics
+    - Permutation, Combination, Power Combination
+  - [Primes](Features-(Primes))
+  - Power
+  - Triangular
+- Search
+  - Binary Search
+- Text
+  - Rolling Hash
+  - Suffix Array
 - Values
   - Modular
     - For Negative
