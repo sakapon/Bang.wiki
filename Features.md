@@ -3,6 +3,7 @@
 - Collections
   - Array (Jagged)
   - Deque
+  - Cumulative Sum
   - Static RAQ
   - Bucket Sort
   - Radix Sort
@@ -11,6 +12,12 @@
   - Union-Find Tree
   - Segment Tree
   - Lazy Segment Tree
+- Geometry
+  - Trigonometry
+- Graphs
+  - Shortest Path
+  - Spanning Tree
+  - Max Flow
 - IO
   - Console Scanner
 - LINQ
@@ -22,7 +29,6 @@
     - Permutation, Combination, Power Combination
   - [Primes](Features-(Primes))
   - Power
-  - Triangular
 - Search
   - Binary Search
 - Text
