@@ -16,8 +16,15 @@
   - Trigonometry
 - Graphs
   - Shortest Path
-  - Spanning Tree
+  - Strongly Connected Components
+  - Topological Sort
+  - Tree
+    - Spanning Tree
+    - Diameter
+    - Euler Tour
   - Max Flow
+    - Max Bipartite Matching
+  - Min Cost Flow
 - IO
   - Console Scanner
 - LINQ
