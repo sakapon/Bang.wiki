@@ -48,7 +48,12 @@
     - nCr, nPr, Factorial
   - Vector, Matrix
 
-Others
+### Others
+- Real Decimal
+- Approximation
+- Equations
+
+### References
 - [CoderLib](https://github.com/sakapon/AtCoder-Contests/tree/master/CSharp/CoderLib)
 - [AlgorithmSample](https://github.com/sakapon/Samples-2020/tree/master/AlgorithmSample)
 - [Harmonia](https://github.com/sakapon/Harmonia/tree/master/Harmonia/Harmonia)
