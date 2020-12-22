@@ -1,4 +1,4 @@
-SPP
+Graphs.SPP
 - `EqualityComparer<TVertex>.Default.Equals` をキャッシュする代わりに `EqualityComparer<TVertex>.Default` をキャッシュする
   - 効果不明
 - GridMap や GridListMap で、ジャグ配列の代わりに矩形配列を使う
