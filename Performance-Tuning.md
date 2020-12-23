@@ -2,6 +2,11 @@
 - `EqualityComparer<TVertex>.Default.Equals` をキャッシュする代わりに `EqualityComparer<TVertex>.Default` をキャッシュする
   - 効果不明
 - GridMap や GridListMap で、ジャグ配列の代わりに矩形配列を使う
-  - 遅くなるっぽい
+  - 少し遅くなる (要追加検証)
 - `(int, int)` の代わりに Point を使う
+  - 少し遅くなる
+  - field を property に変更する？
+- Int, Grid でも Hash を使う
+  - Int: 変わらない
+  - Grid: 少し遅くなる
 - UnweightedEdge をコスト 0 の Edge とする
