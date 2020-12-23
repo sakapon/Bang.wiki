@@ -9,4 +9,6 @@
 - Int, Grid でも Hash を使う
   - Int: 変わらない
   - Grid: 少し遅くなる
+- implicit cast operator を使う
+  - 遅い
 - UnweightedEdge をコスト 0 の Edge とする
