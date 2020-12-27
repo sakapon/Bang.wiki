@@ -11,4 +11,5 @@
   - Grid: 少し遅くなる
 - implicit cast operator を使う
   - 遅い
-- UnweightedEdge をコスト 0 の Edge とする
+- UnweightedEdge をコスト 1 の Edge とする
+  - 速度はほぼ同じ、メモリは多くなるが許容範囲
