@@ -36,6 +36,7 @@
     - Permutation, Combination, Power Combination
   - [Primes](Features-(Primes))
   - Power
+  - DFT
 - Search
   - Binary Search
 - Text
