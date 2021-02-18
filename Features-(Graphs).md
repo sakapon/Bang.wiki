@@ -3,6 +3,8 @@
   - BFS
   - Mod-BFS
   - Dijkstra
+  - Bellman-Ford
+  - Warshall-Floyd
 - Strongly Connected Components
 - Topological Sort
 - Tree
