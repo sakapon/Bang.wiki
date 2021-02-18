@@ -14,17 +14,7 @@
   - Lazy Segment Tree
 - Geometry
   - Trigonometry
-- Graphs
-  - Shortest Path
-  - Strongly Connected Components
-  - Topological Sort
-  - Tree
-    - Spanning Tree
-    - Diameter
-    - Euler Tour
-  - Max Flow
-    - Max Bipartite Matching
-  - Min Cost Flow
+- [Graphs](Features-(Graphs))
 - IO
   - Console Scanner
 - LINQ
