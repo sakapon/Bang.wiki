@@ -1,1 +1,14 @@
-a
+- Shortest Path
+  - DFS
+  - BFS
+  - Mod-BFS
+  - Dijkstra
+- Strongly Connected Components
+- Topological Sort
+- Tree
+  - Spanning Tree
+  - Diameter
+  - Euler Tour
+- Max Flow
+  - Max Bipartite Matching
+- Min Cost Flow
