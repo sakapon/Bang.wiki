@@ -11,6 +11,7 @@
   - Spanning Tree
   - Diameter
   - Euler Tour
-- Max Flow
+- Flow
+  - Max Flow
   - Max Bipartite Matching
-- Min Cost Flow
+  - Min Cost Flow
