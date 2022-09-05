@@ -1,38 +1,36 @@
 ## Basic Operations
 
-### Get/Remove Node
+### Get By Item Range
 
 ```
-- GetFirst()
-- GetLast()
+- GetFirstGeq(T item) -> T
+- GetLastLeq(T item) -> T
 
-Binary Search:
-- GetFirst(Func<T, bool> predicate)
-- GetLast(Func<T, bool> predicate)
-
-By Index:
-- GetAt(int index)
+- GetFirstIndexGeq(T item) -> long
+- GetLastIndexLeq(T item) -> long
+- GetCount(T startItem, T endItem) -> long
 ```
 
-### Get Index
+### Get By Item
 
 ```
-Binary Search:
-- GetFirstIndex(Func<T, bool> predicate)
-- GetLastIndex(Func<T, bool> predicate)
-- GetCount(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
+TBD
 ```
 
-### Get/Remove Items
+### Get By Index
+
+```
+- GetAt(int index) -> T
+- GetFirst() -> T
+- GetLast() -> T
+```
+
+### Get Items
 
 ```
 - GetItems()
-
-Binary Search:
-- GetItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
-
-By Index:
-- GetItems(int startIndex, int endIndex)
+- GetItems(T startItem, T endItem)
+- GetItemsByIndex(int startIndex, int endIndex)
 ```
 
 ### Add Item
