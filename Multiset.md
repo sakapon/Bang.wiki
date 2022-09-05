@@ -35,11 +35,13 @@ By Index:
 - GetItems(int startIndex, int endIndex)
 ```
 
-### Add Item(s)
+### Add Item
 
 ```
-- Add(T item)
-
-Plural:
-- AddItems(IEnumerable<T> items)
+- Add(T item, int delta) -> bool
+- Remove(T item, int delta) -> bool
+- Set(T item, int count)
 ```
+
+### Remove Item
+戻り値が `T` である `GetXxx` に対して `RemoveXxx` が定まる。
