@@ -11,6 +11,8 @@
 
 - GetCountGeq(T item) -> long
 - GetCountLeq(T item) -> long
+
+- GetCountLt(T item) -> long
 - GetCount(T startItem, T endItem) -> long
 ```
 
