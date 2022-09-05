@@ -8,19 +8,26 @@
 
 - GetFirstIndexGeq(T item) -> long
 - GetLastIndexLeq(T item) -> long
+
+- GetCountGeq(T item) -> long
+- GetCountLeq(T item) -> long
 - GetCount(T startItem, T endItem) -> long
 ```
 
 ### Get By Item
 
 ```
-TBD
+- GetFirstIndex(T item) -> long
+- GetLastIndex(T item) -> long
+
+- Contains(T item) -> bool
+- GetCount(T item) -> long
 ```
 
 ### Get By Index
 
 ```
-- GetAt(int index) -> T
+- GetAt(long index) -> T
 - GetFirst() -> T
 - GetLast() -> T
 ```
@@ -30,15 +37,15 @@ TBD
 ```
 - GetItems()
 - GetItems(T startItem, T endItem)
-- GetItemsByIndex(int startIndex, int endIndex)
+- GetItemsByIndex(long startIndex, long endIndex)
 ```
 
 ### Add Item
 
 ```
-- Add(T item, int delta) -> bool
-- Remove(T item, int delta) -> bool
-- Set(T item, int count)
+- Add(T item, long delta) -> bool
+- Remove(T item, long delta) -> bool
+- Set(T item, long count)
 ```
 
 ### Remove Item
