@@ -52,3 +52,10 @@
 
 ### Remove Item
 戻り値が `T` である `GetXxx` に対して `RemoveXxx` が定まる。
+
+### Secondary Methods
+
+```
+- GetFirstIndexGeq(x) = GetCountLt(x) = Count - GetCountGeq(x)
+- GetLastIndexLeq(x) = GetCountLeq(x) - 1
+```
